@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oyindamola | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <article class="profile-card" data-testid="test-profile-card">
+      
+      <figure class="avatar-container">
+        <img 
+          src="WhatsApp Image 2026-04-15 at 7.03.08 PM.jpeg" 
+          alt="Oyindamola - Frontend Developer from Lagos"
+          data-testid="test-user-avatar"
+          class="avatar">
+      </figure>
+
+      <div class="content">
+        <header>
+          <h1 data-testid="test-user-name">Oyindamola</h1>
+        </header>
+
+        <p data-testid="test-user-bio" class="bio">
+          Passionate frontend developer based in Lagos, Nigeria. 
+          I build cute, performant, and beautiful web experiences.
+        </p>
+
+        <div class="time-container">
+          <strong>Current Time (ms):</strong>
+          <span id="current-time" data-testid="test-user-time"></span>
+        </div>
+
+        <nav aria-label="Social links" data-testid="test-user-social-links">
+          <ul class="social-links">
+            <li>
+              <a href="https://x.com/oyindamola" 
+                 target="_blank" 
+                 rel="noopener noreferrer"
+                 data-testid="test-user-social-twitter">
+                Twitter
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/oyindamola-solarin-b348ab3b6/" 
+                 target="_blank" 
+                 rel="noopener noreferrer"
+                 data-testid="test-user-social-linkedin">
+                 LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/sollylovessolly" 
+                 target="_blank" 
+                 rel="noopener noreferrer"
+                 data-testid="test-user-social-github">
+                 GitHub
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="hobbies-dislikes">
+            <section data-testid="test-user-hobbies">
+            <h2>Hobbies</h2>
+            <ul class="hobbies-list">
+                <li>dressing up</li>
+                <li>hanging out with friends</li>
+                <li>coding</li>
+                <li>making impulsive decisions</li>
+            </ul>
+            </section>
+
+            <section data-testid="test-user-dislikes">
+            <h2>Dislikes</h2>
+            <ul class="dislikes-list">
+                <li>wall geckoes</li>
+                <li>noisy environments</li>
+                <li>not hanging out with friends</li>
+                <li>not coding</li>
+            </ul>
+            </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
