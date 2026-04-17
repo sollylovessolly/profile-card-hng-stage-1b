@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>oyindamola | Profile</title>
+  <title>oyindamola'sProfile</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="container">
+
+
     <article class="profile-card" data-testid="test-profile-card">
       
       <figure class="avatar-container">
         <img 
-          src="WhatsApp Image 2026-04-15 at 7.03.08 PM.jpeg" 
+          src="avatar.jpeg" 
           alt="Oyindamola - Frontend Developer from Lagos"
           data-testid="test-user-avatar"
           class="avatar">
@@ -20,7 +22,7 @@
 
       <div class="content">
         <header>
-          <h1 data-testid="test-user-name">Oyindamola</h1>
+          <h2 data-testid="test-user-name">Oyindamola Solarin</h2>
         </header>
 
         <p data-testid="test-user-bio" class="bio">
@@ -30,7 +32,11 @@
 
         <div class="time-container">
           <strong>Current Time (ms):</strong>
-          <span id="current-time" data-testid="test-user-time"></span>
+          <span 
+            id="current-time" 
+            data-testid="test-user-time"
+            aria-live="polite">
+          </span>
         </div>
 
         <nav aria-label="Social links" data-testid="test-user-social-links">
@@ -48,7 +54,7 @@
                  target="_blank" 
                  rel="noopener noreferrer"
                  data-testid="test-user-social-linkedin">
-                 LinkedIn
+                LinkedIn
               </a>
             </li>
             <li>
@@ -56,32 +62,32 @@
                  target="_blank" 
                  rel="noopener noreferrer"
                  data-testid="test-user-social-github">
-                 GitHub
+                GitHub
               </a>
             </li>
           </ul>
         </nav>
 
         <div class="hobbies-dislikes">
-            <section data-testid="test-user-hobbies">
-            <h2>Hobbies</h2>
-            <ul class="hobbies-list">
-                <li>dressing up</li>
-                <li>hanging out with friends</li>
-                <li>coding</li>
-                <li>making impulsive decisions</li>
+          <section aria-labelledby="hobbies-heading">
+            <h3 id="hobbies-heading">Hobbies</h3>
+            <ul data-testid="test-user-hobbies" class="hobbies-list">
+              <li>dressing up</li>
+              <li>hanging out with friends</li>
+              <li>coding</li>
+              <li>making impulsive decisions</li>
             </ul>
-            </section>
+          </section>
 
-            <section data-testid="test-user-dislikes">
-            <h2>Dislikes</h2>
-            <ul class="dislikes-list">
-                <li>wall geckoes</li>
-                <li>noisy environments</li>
-                <li>not hanging out with friends</li>
-                <li>not coding</li>
+          <section aria-labelledby="dislikes-heading">
+            <h3 id="dislikes-heading">Dislikes</h3>
+            <ul data-testid="test-user-dislikes" class="dislikes-list">
+              <li>wall geckoes</li>
+              <li>noisy environments</li>
+              <li>not hanging out with friends</li>
+              <li>not coding</li>
             </ul>
-            </section>
+          </section>
         </div>
       </div>
     </article>
