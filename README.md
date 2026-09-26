@@ -1,4 +1,4 @@
-# Oyindamola's Profile Card
+# Profile Card
 
 A semantic, accessible, and responsive profile card built with HTML, CSS, and vanilla JavaScript. 
 
